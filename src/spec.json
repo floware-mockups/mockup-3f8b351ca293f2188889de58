@@ -1,0 +1,255 @@
+{
+  "title": "Gestione delle pratiche allo sportello",
+  "description": "Consulta le richieste dei cittadini, verifica lo stato di lavorazione e monitora le scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-sportello",
+      "title": "Richieste allo sportello",
+      "description": "Elenco delle pratiche con dati essenziali, stato e scadenza.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "9"
+        },
+        {
+          "label": "In attesa",
+          "value": "5"
+        },
+        {
+          "label": "In scadenza",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2025-041",
+          "Attestazione di residenza",
+          "In lavorazione",
+          "18/06/2025"
+        ],
+        [
+          "SP-2025-042",
+          "Occupazione temporanea",
+          "In attesa documenti",
+          "19/06/2025"
+        ],
+        [
+          "SP-2025-043",
+          "Iscrizione al servizio Nubi",
+          "Ricevuta",
+          "20/06/2025"
+        ],
+        [
+          "SP-2025-044",
+          "Contributo trasporto Vela",
+          "In lavorazione",
+          "20/06/2025"
+        ],
+        [
+          "SP-2025-045",
+          "Richiesta accesso atti",
+          "Da assegnare",
+          "23/06/2025"
+        ],
+        [
+          "SP-2025-046",
+          "Autorizzazione insegna Lumo",
+          "In attesa documenti",
+          "24/06/2025"
+        ],
+        [
+          "SP-2025-047",
+          "Certificato di destinazione",
+          "In lavorazione",
+          "25/06/2025"
+        ],
+        [
+          "SP-2025-048",
+          "Iscrizione mensa Nubi",
+          "Ricevuta",
+          "26/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "in-lavorazione",
+      "title": "Pratiche in lavorazione",
+      "description": "Richieste assegnate agli uffici, con avanzamento e prossima scadenza.",
+      "metrics": [
+        {
+          "label": "Assegnate",
+          "value": "9"
+        },
+        {
+          "label": "Da verificare",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di riscontro",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Ufficio",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2025-033",
+          "Servizi Lumo",
+          "Verifica dati",
+          "17/06/2025"
+        ],
+        [
+          "SP-2025-034",
+          "Mobilità Vela",
+          "Istruttoria",
+          "18/06/2025"
+        ],
+        [
+          "SP-2025-036",
+          "Attività Nubi",
+          "Verifica dati",
+          "19/06/2025"
+        ],
+        [
+          "SP-2025-037",
+          "Archivio Lumo",
+          "In attesa di riscontro",
+          "20/06/2025"
+        ],
+        [
+          "SP-2025-038",
+          "Servizi Vela",
+          "Istruttoria",
+          "23/06/2025"
+        ],
+        [
+          "SP-2025-039",
+          "Ambiente Nubi",
+          "Verifica dati",
+          "24/06/2025"
+        ],
+        [
+          "SP-2025-040",
+          "Mobilità Lumo",
+          "In attesa di riscontro",
+          "25/06/2025"
+        ],
+        [
+          "SP-2025-049",
+          "Attività Vela",
+          "Istruttoria",
+          "26/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Ufficio",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "pratiche-concluse",
+      "title": "Pratiche concluse",
+      "description": "Richieste chiuse di recente, con esito e data di conclusione.",
+      "metrics": [
+        {
+          "label": "Concluse questa settimana",
+          "value": "7"
+        },
+        {
+          "label": "Accolte",
+          "value": "6"
+        },
+        {
+          "label": "Da integrare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Esito",
+        "Data conclusione"
+      ],
+      "rows": [
+        [
+          "SP-2025-025",
+          "Attestazione di residenza",
+          "Accolta",
+          "10/06/2025"
+        ],
+        [
+          "SP-2025-026",
+          "Iscrizione al servizio Nubi",
+          "Accolta",
+          "10/06/2025"
+        ],
+        [
+          "SP-2025-027",
+          "Accesso agli atti",
+          "Accolta",
+          "11/06/2025"
+        ],
+        [
+          "SP-2025-028",
+          "Contributo trasporto Vela",
+          "Da integrare",
+          "11/06/2025"
+        ],
+        [
+          "SP-2025-029",
+          "Occupazione temporanea",
+          "Accolta",
+          "12/06/2025"
+        ],
+        [
+          "SP-2025-030",
+          "Certificato di destinazione",
+          "Accolta",
+          "12/06/2025"
+        ],
+        [
+          "SP-2025-031",
+          "Autorizzazione insegna Lumo",
+          "Accolta",
+          "13/06/2025"
+        ],
+        [
+          "SP-2025-032",
+          "Iscrizione mensa Nubi",
+          "Accolta",
+          "13/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Esito",
+        "Data conclusione"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
